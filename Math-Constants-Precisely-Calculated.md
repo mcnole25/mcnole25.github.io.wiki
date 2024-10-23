@@ -62,4 +62,4 @@ This one may seem obvious, but 1 is defined as the real number unit. The most ba
 ## i
 **Imaginary/Complex number**
 
-The square root of -1 does not correspond to any real number. i is imagined as the square root of -1. A lot of useful math with i exists. Complex numbers can be formed by adding a real number to an imaginary number.
+The square root of -1 does not correspond to any real number. i is imagined as the square root of -1. Complex numbers can be formed by adding a real number to an imaginary number.
