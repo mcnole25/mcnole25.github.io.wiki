@@ -60,6 +60,6 @@ This one may seem obvious, but 0 is defined as the origin of all real numbers. A
 This one may seem obvious, but 1 is defined as the real number unit. The most basic idea of 1 is the quantity of a singular item.
 
 ## i
-**Imaginary/Complex number**
+**Imaginary/Complex**
 
 The square root of -1 does not correspond to any real number. i is imagined as the square root of -1. Complex numbers can be formed by adding a real number to an imaginary number.
