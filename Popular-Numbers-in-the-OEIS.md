@@ -4,7 +4,7 @@ The keyword I searched was "nice", and I sorted by sequence number (A000001-A001
 
 What are the most common numbers that appear in OEIS sequences? Here's the table.
 
-See how many appearances your favorite number makes. (This is only a sample of 500 sequences, not every sequence.)
+See how many appearances your favorite number makes. (This is only a sample of 500 sequences with 18302 integers, not every sequence.)
 
 |Rank|Integer|Appearances|
 |-|-|-|
