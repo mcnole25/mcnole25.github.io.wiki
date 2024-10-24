@@ -4,6 +4,8 @@ I did this for curiosity purposes. OEIS's files can be found on this site.
 
 See if you can find your favorite number in the table. The sequences processed are A000001 to A003999.
 
+13860 is the highest number that appears. 203 is the lowest number that doesn't appear.
+
 |Rank|Integer|Appearances|
 |-|-|-|
 #1|1|5195|
