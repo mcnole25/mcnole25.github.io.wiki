@@ -23,7 +23,7 @@ You don't _have_ to follow this table, but this is what people might assume how 
 |r|Circular radius
 |s|Probability
 |t|Time in seconds
-|u|???
+|u|Atomic mass unit
 |v|Velocity
 |w|4th dimension axis
 |x|Graph axis
