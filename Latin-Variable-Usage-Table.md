@@ -21,7 +21,7 @@ You don't _have_ to follow this table, but this is what people might assume how 
 |p|Fraction numerator
 |q|Fraction denominator
 |r|Circular radius
-|s|???
+|s|Probability
 |t|Time in seconds
 |u|???
 |v|Velocity
