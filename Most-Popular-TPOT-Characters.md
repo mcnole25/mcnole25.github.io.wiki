@@ -1,4 +1,4 @@
-What is the most popular TPOT character, based on blogs saying "Who's your favorite?"
+What is the most popular TPOT character, based on blogs asking "Who's your favorite character"?
 
 TPOT is an object show with 45 contestants battling for Two (the host)'s powers. Contestants get eliminated each episode.
 
