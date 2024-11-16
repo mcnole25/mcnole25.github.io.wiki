@@ -1,4 +1,4 @@
-Formulas for the number of digits in equations.
+These are my formulas for the number of digits in equations.
 
 ("Digit digits" means the count of digits in the value is that many digits long.)
 
@@ -26,4 +26,4 @@ Number of digits in 2^n: `log10(2)*n + 1`
 
 Number of digits in 2^2^n: `log10(2)*2^n + 1`
 
-Digit digits in 2^2^n: `~log10(2^n) - log10(log2(10)) + 1`
+Digit digits in 2^2^n: `~log10(2^n + 1) - log10(log2(10)) + 1`
