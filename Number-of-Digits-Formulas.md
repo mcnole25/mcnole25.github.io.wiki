@@ -28,4 +28,4 @@ Number of digits in 2^n: `log10(2)*n + 1`
 
 Number of digits in 2^2^n: `log10(2)*2^n + 1`
 
-Digit digits in 2^2^n: `~log10(2^n) - log10(log2(10)) + 1`
+Digit digits in 2^2^n: `~log10(2)*n - log10(log2(10)) + 1`
