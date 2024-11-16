@@ -1,0 +1,21 @@
+Formulas for the number of digits in equations.
+
+("Digit digits" means the count of digits in the value is that many digits long.)
+
+## Powers of 10
+
+Number of digits in 10^n: `n+1`
+
+Number of digits in 10^10^n: `10^n+1`
+
+Digit digits in 10^10^n: `n+1`
+
+Digit digit digits in 10^10^10^n: `n+1`
+
+## Lowest n-digit numbers
+
+Lowest n-digit number: `10^(n-1)`
+
+Lowest n-digit-digit number: `10^(10^(n-1)-1)`
+
+Lowest n-digit-digit-digit number: `10^(10^(10^(n-1)-1)-1)`
