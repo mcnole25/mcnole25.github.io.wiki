@@ -2,6 +2,8 @@ These are my formulas for the number of digits in equations.
 
 ("Digit digits" means the count of digits in the value is that many digits long.)
 
+e.g. 123456789012345 --> 15 digits --> double digit count
+
 ## Powers of 10
 
 Number of digits in 10^n: `n+1`
