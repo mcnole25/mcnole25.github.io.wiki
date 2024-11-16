@@ -1,4 +1,4 @@
-These are my formulas for the number of digits in equations.
+These are my formulas for the number of _integer digits_ in equations.
 
 ("Digit digits" means the count of digits in the value is that many digits long.)
 
