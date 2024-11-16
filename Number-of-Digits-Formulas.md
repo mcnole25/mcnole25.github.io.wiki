@@ -19,3 +19,11 @@ Lowest n-digit number: `10^(n-1)`
 Lowest n-digit-digit number: `10^(10^(n-1)-1)`
 
 Lowest n-digit-digit-digit number: `10^(10^(10^(n-1)-1)-1)`
+
+## Powers of 2
+
+Number of digits in 2^n: `log10(2)*n + 1`
+
+Number of digits in 2^2^n: `log10(2)*2^n + 1`
+
+Digit digits in 2^2^n: `~log10(2^n) - log10(log2(10)) + 1`
