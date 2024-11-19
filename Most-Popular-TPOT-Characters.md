@@ -4,6 +4,8 @@ TPOT is an object show with 45 contestants battling for Two (the host)'s powers.
 
 **Mention counts may be inaccurate for actual fan favorites.** 1075 votes have been scraped in total. The median votes is 21.
 
+Click [here](https://github.com/mcnole25/mcnole25.github.io/blob/master/tpot-ranking.txt) to see my personal BFB/TPOT ranking.
+
 |Rank|Mentions (votes)|Character|
 |-|-|-|
 #1|59|TV
