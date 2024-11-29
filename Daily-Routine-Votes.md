@@ -1,4 +1,6 @@
-**1565 votes were casted on top 40 daily tasks. These numbers were counted by Reddit comments and are subject to a degree of error.**
+**1565 votes were casted on top 40 daily tasks.**
+
+**These numbers were counted by Reddit comments and are subject to a degree of error.**
 Votes|Task|Category
 -|-|-
 202|Work|Work
