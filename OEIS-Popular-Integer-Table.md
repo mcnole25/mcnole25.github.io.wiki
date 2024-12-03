@@ -2,7 +2,7 @@ I processed the first 20000 sequences in the OEIS, and analysed how common the i
 
 I did this for curiosity purposes. OEIS's files can be found on Github (the current website).
 
-Scroll down to the bottom to see leaderboards of numbers with 4+ digits.
+If you want to see numbers with more than 3 digits, scroll down to the bottom to see top-20 leaderboards of 4+ digit numbers.
 
 ```
 Statistics:
@@ -1013,7 +1013,7 @@ Appearances|Integer
 14|998
 24|999
 
-Most common 4 digit numbers:
+Most popular 4 digit numbers:
 
 Appearances|Integer
 -|-
@@ -1037,3 +1037,53 @@ Appearances|Integer
 56|1680
 56|1008
 55|5040
+
+Most popular 5 digit numbers:
+
+Appearances|Integer
+-|-
+60|36525
+53|32768
+51|16384
+50|65536
+43|10000
+35|36524
+34|14400
+33|19683
+33|14641
+32|59049
+30|40320
+29|65537
+29|20160
+29|15625
+27|27720
+27|15120
+24|10395
+23|16807
+23|11111
+23|11011
+
+Most popular 6 digit numbers:
+
+Appearances|Integer
+-|-
+44|262144
+29|524288
+28|131072
+25|177147
+23|531441
+23|131071
+23|100000
+19|823543
+19|117649
+19|111111
+18|524287
+17|390625
+17|362880
+16|360360
+14|353792
+14|279936
+13|720720
+13|130321
+12|455192
+12|352716
