@@ -6,8 +6,10 @@ Scroll down to the bottom to see top-20 leaderboards of 4+ digit numbers.
 
 ```
 Statistics:
+404748 total appearances have been made, with 50 appearances being the median.
 964 is the least common integer in this table.
 1603 is the first nonnegative integer to not appear.
+The number 1 appears about 3x per sequence on average.
 ```
 
 Appearances|Integer
