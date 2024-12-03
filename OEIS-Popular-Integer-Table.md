@@ -2,7 +2,7 @@ I processed the first 20000 sequences in the OEIS, and analysed how common the i
 
 I did this for curiosity purposes. OEIS's files can be found on Github (the current website).
 
-If you want to see numbers with more than 3 digits, scroll down to the bottom to see top-20 leaderboards of 4+ digit numbers.
+Scroll down to the bottom to see top-20 leaderboards of 4+ digit numbers.
 
 ```
 Statistics:
@@ -1087,3 +1087,78 @@ Appearances|Integer
 13|130321
 12|455192
 12|352716
+
+Most popular 7 digit numbers:
+
+Appearances|Integer
+-|-
+35|2097152
+34|1048576
+29|4194304
+25|3628800
+24|1000000
+23|8388608
+19|4782969
+15|1594323
+14|1953125
+13|1310354
+12|1048577
+11|2796203
+11|1418481
+10|5764801
+10|5200300
+10|1771561
+10|1352078
+10|1026169
+10|1002001
+9|9765625
+
+Most popular 8 digit numbers:
+
+Appearances|Integer
+-|-
+30|16777216
+25|67108864
+20|33554432
+17|21322314
+16|14233221
+16|10000000
+14|43046721
+12|22368256
+11|19487171
+11|18429849
+10|54018521
+10|48828125
+10|14348907
+10|10187685
+9|77558760
+9|29641625
+9|20633239
+9|10077696
+8|66318474
+8|62748517
+
+Most popular 9 digit numbers:
+
+Appearances|Integer
+-|-
+19|268435456
+17|134217728
+14|479001600
+14|300540195
+13|387420489
+13|100000000
+11|243953161
+11|129140163
+10|423281535
+9|536870912
+9|362797056
+9|162512286
+9|145422675
+8|536870911
+8|429981696
+8|239500800
+8|213393664
+7|715827883
+7|708158977
+7|660602880
