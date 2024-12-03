@@ -1,12 +1,16 @@
-I processed the first 20000 sequences in the OEIS, and analyzed how common nonnegative integers are.
+I processed the first 20000 sequences in the OEIS, and analysed how common the integers 0 to 999 are.
 
 I did this for curiosity purposes. OEIS's files can be found on Github (the current website).
 
-See if you can find your favorite number in the table. The sequences processed are A000001 to A020000.
+Scroll down to the bottom to see leaderboards of numbers with 4+ digits.
 
+```
+Statistics:
+964 is the least common integer in this table.
 1603 is the first nonnegative integer to not appear.
+```
 
-Integer|Appearances
+Appearances|Integer
 -|-
 50102|0
 60065|1
@@ -1008,3 +1012,28 @@ Integer|Appearances
 29|997
 14|998
 24|999
+
+Most common 4 digit numbers:
+
+Appearances|Integer
+-|-
+160|1024
+112|1001
+104|2048
+103|4096
+89|1000
+80|1260
+77|2520
+70|1296
+68|1025
+67|3003
+62|6561
+62|1365
+62|1331
+57|2401
+57|1152
+57|1080
+57|1026
+56|1680
+56|1008
+55|5040
