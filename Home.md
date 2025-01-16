@@ -51,8 +51,8 @@ Note: This wiki is a part of the website. Interesting math and physics articles 
 37	Basketball
 38	Puffball
 39	Bubble
-40	Bell
-41	Taco
+40	Taco
+41	Bell
 42	Ruby
 43	Firey
 44	Stapy
@@ -79,8 +79,8 @@ Note: This wiki is a part of the website. Interesting math and physics articles 
 
 -Hate-
 63	Yellow Face
-64	Roboty
+64	Firey Jr
 65	Dora
-66	Firey Jr
+66	Roboty
 67	David
 ```
