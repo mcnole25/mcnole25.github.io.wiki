@@ -8,7 +8,7 @@ Table only shows the top 2000 entries (196218 entries total).
 
 The largest number to appear has 196 digits (sequence A019437).
 
-The least common 3 digit number is 996 (not shown).
+The least common 3 digit number is 951 (not shown).
 
 Appearances|Percentage|Integer
 -|-|-
