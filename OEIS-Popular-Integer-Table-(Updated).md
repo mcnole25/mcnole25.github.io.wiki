@@ -2,6 +2,8 @@
 
 This table only shows the top 1742 entries. 4605 is the first number to not appear anywhere. As of 7 Mar 2025.
 
+The highest number to appear is a 196-digit number (sequence A019437)
+
 Count|Percent|Word
 -|-|-
 156692|09.22%|1
@@ -1747,4 +1749,4 @@ Count|Percent|Word
 000040|00.00%|6720
 000040|00.00%|943
 
-_Results have been omitted after the least common 3 digit integer, 943._
+_247670 results have been omitted after the least common 3 digit integer, 943._
